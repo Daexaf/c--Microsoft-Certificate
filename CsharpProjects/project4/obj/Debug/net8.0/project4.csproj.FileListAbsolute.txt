@@ -1,0 +1,14 @@
+C:\kode\c#\CsharpProjects\project4\bin\Debug\net8.0\project4.exe
+C:\kode\c#\CsharpProjects\project4\bin\Debug\net8.0\project4.deps.json
+C:\kode\c#\CsharpProjects\project4\bin\Debug\net8.0\project4.runtimeconfig.json
+C:\kode\c#\CsharpProjects\project4\bin\Debug\net8.0\project4.dll
+C:\kode\c#\CsharpProjects\project4\bin\Debug\net8.0\project4.pdb
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.GeneratedMSBuildEditorConfig.editorconfig
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.AssemblyInfoInputs.cache
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.AssemblyInfo.cs
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.csproj.CoreCompileInputs.cache
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.dll
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\refint\project4.dll
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.pdb
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\project4.genruntimeconfig.cache
+C:\kode\c#\CsharpProjects\project4\obj\Debug\net8.0\ref\project4.dll

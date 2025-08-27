@@ -1,0 +1,14 @@
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.AssemblyInfoInputs.cache
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.AssemblyInfo.cs
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.csproj.CoreCompileInputs.cache
+C:\kode\c#\CsharpProjects\project5-1\bin\Debug\net8.0\project5-1.exe
+C:\kode\c#\CsharpProjects\project5-1\bin\Debug\net8.0\project5-1.deps.json
+C:\kode\c#\CsharpProjects\project5-1\bin\Debug\net8.0\project5-1.runtimeconfig.json
+C:\kode\c#\CsharpProjects\project5-1\bin\Debug\net8.0\project5-1.dll
+C:\kode\c#\CsharpProjects\project5-1\bin\Debug\net8.0\project5-1.pdb
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.dll
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\refint\project5-1.dll
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.pdb
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\project5-1.genruntimeconfig.cache
+C:\kode\c#\CsharpProjects\project5-1\obj\Debug\net8.0\ref\project5-1.dll
